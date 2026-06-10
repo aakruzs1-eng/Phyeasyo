@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>PhyEasyO Physiotherapy Clinic | Mayur Vihar Delhi</title>
+  <meta
+    name="description"
+    content="PhyEasyO Physiotherapy & Rehabilitation Clinic in Mayur Vihar, Delhi. Back pain, knee pain, sports injury and post-surgery rehab."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg: #fffaf4;
+      --surface: #ffffff;
+      --cream: #f5eadc;
+      --text: #24322e;
+      --muted: #64736d;
+      --primary: #24745b;
+      --primary-dark: #185744;
+      --accent: #e1824f;
+      --border: rgba(36, 50, 46, 0.13);
+      --shadow: 0 22px 70px rgba(36, 50, 46, 0.14);
+      --soft-shadow: 0 12px 40px rgba(36, 50, 46, 0.1);
+      --radius: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Fraunces", serif;
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 8vw, 6rem);
+    }
+
+    h2 {
+      font-size: clamp(2.4rem, 5vw, 4.4rem);
+    }
+
+    h3 {
+      font-size: 1.45rem;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 90px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--primary);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 680px;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      transition: 0.25s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 12px 30px rgba(36, 116, 91, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.72);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface);
+      transform: translateY(-2px);
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(255, 250, 244, 0.82);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-family: "Fraunces", serif;
+      font-size: 1.25rem;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      min-height: 96vh;
+      padding: 128px 0 70px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(110deg, rgba(255, 250, 244, 0.96), rgba(245, 234, 220, 0.92)),
+        url("https://images.unsplash.com/photo-1571019613914-85f342c1d7b3?auto=format&fit=crop&w=1800&q=85") center/cover;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -180px;
+      top: 120px;
+      width: 520px;
+      height: 520px;
+      border-radius: 999px;
+      background: rgba(225, 130, 79, 0.16);
+      filter: blur(20px);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      background: rgba(36, 116, 91, 0.1);
+      color: var(--primary);
+      border: 1px solid rgba(36, 116, 91, 0.16);
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 22px;
+    }
+
+    .tag-pill span {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .hero h1 em {
+      color: var(--primary);
+      font-style: italic;
+      display: block;
+    }
+
+    .hero-copy {
+      font-size: 1.13rem;
+      color: var(--muted);
+      max-width: 580px;
+      margin: 24px 0 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .stats {
+      display: flex;
+      gap: 24px;
+      margin-top: 36px;
+      flex-wrap: wrap;
+    }
+
+    .stat {
+      min-width: 110px;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: "Fraunces", serif;
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--text);
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: 34px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 8px solid rgba(255, 255, 255, 0.7);
+      background: var(--surface);
+    }
+
+    .hero-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3.3;
+      object-fit: cover;
+    }
+
+    .floating-note {
+      position: absolute;
+      left: -20px;
+      bottom: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px 18px;
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 250px;
+    }
+
+    .note-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: rgba(225, 130, 79, 0.14);
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+      flex: 0 0 auto;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 42px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: 0 5px 24px rgba(36, 50, 46, 0.04);
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--soft-shadow);
+      border-color: rgba(36, 116, 91, 0.28);
+    }
+
+    .icon {
+      width: 50px;
+      height: 50px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      background: rgba(36, 116, 91, 0.1);
+      color: var(--primary);
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-top: 10px;
+      font-size: 0.98rem;
+    }
+
+    .cream {
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .about-mark {
+      min-height: 390px;
+      border-radius: 34px;
+      background:
+        linear-gradient(145deg, rgba(36, 116, 91, 0.92), rgba(225, 130, 79, 0.88)),
+        url("https://images.unsplash.com/photo-1584516150909-c43483ee7932?auto=format&fit=crop&w=1000&q=80") center/cover;
+      color: white;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      box-shadow: var(--soft-shadow);
+      padding: 34px;
+    }
+
+    .about-mark .big {
+      font-family: "Fraunces", serif;
+      font-size: 5rem;
+      line-height: 1;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    .chip {
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 44px;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .center .lead {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 42px;
+    }
+
+    blockquote {
+      color: var(--text);
+      font-weight: 500;
+      margin-top: 14px;
+    }
+
+    .quote-mark {
+      color: rgba(36, 116, 91, 0.35);
+      font-family: "Fraunces", serif;
+      font-size: 3.2rem;
+      line-height: 0.7;
+    }
+
+    .person {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: rgba(36, 116, 91, 0.12);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+    }
+
+    .person small {
+      color: var(--muted);
+    }
+
+    .insta-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 24px;
+      margin-bottom: 34px;
+    }
+
+    .insta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .insta-tile {
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      aspect-ratio: 1;
+      background: #ddd;
+    }
+
+    .insta-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.45s ease;
+    }
+
+    .insta-tile:hover img {
+      transform: scale(1.07);
+    }
+
+    .insta-tile::after {
+      content: "Instagram";
+      position: absolute;
+      inset: 0;
+      background: rgba(36, 116, 91, 0.46);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      opacity: 0;
+      transition: 0.25s ease;
+    }
+
+    .insta-tile:hover::after {
+      opacity: 1;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 13px;
+      margin-top: 30px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      transition: 0.25s ease;
+    }
+
+    .contact-row:hover {
+      background: white;
+      border-color: rgba(36, 116, 91, 0.3);
+    }
+
+    .contact-row strong {
+      display: block;
+    }
+
+    .contact-row span {
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 800;
+    }
+
+    .map {
+      min-height: 460px;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--soft-shadow);
+      background: var(--surface);
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 460px;
+      border: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 60;
+      width: 58px;
+      height: 58px;
+      border-radius: 999px;
+      background: #25d366;
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 1.55rem;
+      box-shadow: 0 14px 36px rgba(37, 211, 102, 0.36);
+      transition: 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    @media (max-width: 900px) {
+      nav {
+        display: none;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 112px;
+      }
+
+      .hero-card {
+        max-width: 560px;
+      }
+
+      .floating-note {
+        left: 14px;
+        bottom: 14px;
+      }
+
+      .benefits-grid,
+      .testimonials {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        width: min(100% - 28px, 1120px);
+      }
+
+      .section {
+        padding: 70px 0;
+      }
+
+      .nav .btn {
+        min-height: 40px;
+        padding: 0 14px;
+        font-size: 0.9rem;
+      }
+
+      .brand span {
+        font-size: 0.95rem;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-bottom: 58px;
+      }
+
+      .hero-copy {
+        font-size: 1rem;
+      }
+
+      .card-grid,
+      .benefits-grid,
+      .testimonials,
+      .insta-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .insta-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .insta-head {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .stats {
+        gap: 18px;
+      }
+
+      .stat {
+        min-width: 88px;
+      }
+
+      .about-mark {
+        min-height: 300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Replace this number with the clinic's real phone number -->
+  <!-- Current placeholder: +91 98765 43210 -->
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="PhyEasyO Home">
+        <div class="logo">P</div>
+        <span>PhyEasyO</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#benefits">Why Us</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a
+        class="btn btn-primary"
+        href="https://wa.me/919876543210?text=Hi%20PhyEasyO%2C%20I%20would%20like%20to%20book%20an%20appointment."
+        target="_blank"
+        rel="noopener"
+      >
+        Book
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="tag-pill"><span></span> Rehab to Fit</div>
+
+          <h1>
+            Pain-free living
+            <em>starts here.</em>
+          </h1>
+
+          <p class="hero-copy">
+            PhyEasyO Physiotherapy & Rehabilitation Clinic helps you recover from pain,
+            injury and surgery with modern, evidence-based care in Mayur Vihar.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/919876543210?text=Hi%20PhyEasyO%2C%20I%20would%20like%20to%20book%20an%20appointment."
+              target="_blank"
+              rel="noopener"
+            >
+              Book Appointment
+            </a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <strong>500+</strong>
+              <span>Patients treated</span>
+            </div>
+            <div class="stat">
+              <strong>5★</strong>
+              <span>Average rating</span>
+            </div>
+            <div class="stat">
+              <strong>7+</strong>
+              <span>Years experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=85"
+            alt="Physiotherapist guiding a patient through rehabilitation exercise"
+          />
+          <div class="floating-note">
+            <div class="note-icon">♥</div>
+            <div>
+              <strong>Certified Care</strong><br />
+              <small>Mayur Vihar, Delhi</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <span class="eyebrow">Services</span>
+        <h2>What we treat</h2>
+        <p class="lead">
+          Comprehensive physiotherapy programs tailored to your condition, lifestyle
+          and recovery goals.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="icon">↕</div>
+            <h3>Back Pain Treatment</h3>
+            <p>
+              Targeted relief for chronic and acute back pain through manual therapy,
+              posture correction and core strengthening.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">◉</div>
+            <h3>Knee Pain / OA Rehab</h3>
+            <p>
+              Evidence-based osteoarthritis rehab programs that rebuild strength,
+              mobility and confidence in every step.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Sports Injury Rehab</h3>
+            <p>
+              Return-to-play rehabilitation for athletes, from injury management to
+              performance restoration.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">＋</div>
+            <h3>Post-Surgery Rehab</h3>
+            <p>
+              Structured recovery after orthopedic surgery, designed around your
+              surgeon’s protocol and healing timeline.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section cream">
+      <div class="container about-grid">
+        <div class="about-mark">
+          <div>
+            <div class="big">P</div>
+            <h3>PhyEasyO</h3>
+            <p>Physiotherapy & Rehabilitation</p>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow">About the Clinic</span>
+          <h2>Care that moves with you.</h2>
+
+          <p class="lead">
+            PhyEasyO Physiotherapy & Rehabilitation Clinic is a dedicated space in
+            Mayur Vihar where modern science meets compassionate care. We believe
+            recovery is more than treatment — it is a journey from pain to performance.
+          </p>
+
+          <p class="lead">
+            Led by certified physiotherapists, the clinic combines hands-on manual
+            therapy, modern rehab techniques and personalized exercise guidance to
+            deliver results that last.
+          </p>
+
+          <div class="chips">
+            <span class="chip">Manual Therapy</span>
+            <span class="chip">Dry Needling</span>
+            <span class="chip">Electrotherapy</span>
+            <span class="chip">Sports Rehab</span>
+            <span class="chip">Geriatric Care</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits" class="section">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow">Why patients choose us</span>
+          <h2>Designed around your recovery.</h2>
+          <p class="lead">
+            Treatment focused on comfort, clarity and long-term movement confidence.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="card">
+            <div class="icon">☑</div>
+            <h3>Personalized Treatment</h3>
+            <p>Every plan is built around your body, your pain and your goals.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">★</div>
+            <h3>Certified Physiotherapist</h3>
+            <p>Care by qualified clinicians with hands-on clinical expertise.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">◎</div>
+            <h3>Modern Rehab Techniques</h3>
+            <p>Manual therapy, electrotherapy and functional exercise training.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">⌂</div>
+            <h3>Home Exercise Guidance</h3>
+            <p>Clear exercise plans so your recovery continues at home.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cream">
+      <div class="container">
+        <span class="eyebrow">Patient Stories</span>
+        <h2>Real recoveries, real results.</h2>
+
+        <div class="testimonials">
+          <article class="card">
+            <div class="quote-mark">“</div>
+            <blockquote>
+              Very effective treatment for my shoulder pain. Within a few sessions I
+              could lift my arm again without discomfort.
+            </blockquote>
+            <div class="person">
+              <div class="avatar">R</div>
+              <div>
+                <strong>Ritu Sharma</strong><br />
+                <small>Mayur Vihar</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="quote-mark">“</div>
+            <blockquote>
+              I came in with severe knee pain. The personalized rehab plan got me
+              walking comfortably again in weeks.
+            </blockquote>
+            <div class="person">
+              <div class="avatar">A</div>
+              <div>
+                <strong>Amit Khanna</strong><br />
+                <small>Patparganj</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="quote-mark">“</div>
+            <blockquote>
+              Professional, patient and genuinely caring. The home exercises were a
+              game-changer for my back pain.
+            </blockquote>
+            <div class="person">
+              <div class="avatar">N</div>
+              <div>
+                <strong>Neha Verma</strong><br />
+                <small>Noida</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="instagram" class="section">
+      <div class="container">
+        <div class="insta-head">
+          <div>
+            <span class="eyebrow">@phyeasyo.physio</span>
+            <h2>From our Instagram.</h2>
+            <p class="lead">
+              Daily tips, exercise demos and patient wins — straight from the clinic.
+            </p>
+          </div>
+
+          <a
+            class="btn btn-outline"
+            href="https://www.instagram.com/phyeasyo.physio/"
+            target="_blank"
+            rel="noopener"
+          >
+            Follow Instagram
+          </a>
+        </div>
+
+        <div class="insta-grid">
+          <a class="insta-tile" href="https://www.instagram.com/phyeasyo.physio/" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="Physiotherapy Instagram preview" />
+          </a>
+          <a class="insta-tile" href="https://www.instagram.com/phyeasyo.physio/" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80" alt="Rehab exercise Instagram preview" />
+          </a>
+          <a class="insta-tile" href="https://www.instagram.com/phyeasyo.physio/" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1606902965551-dce093cda6e7?auto=format&fit=crop&w=800&q=80" alt="Clinic treatment Instagram preview" />
+          </a>
+          <a class="insta-tile" href="https://www.instagram.com/phyeasyo.physio/" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80" alt="Modern physiotherapy Instagram preview" />
+          </a>
+          <a class="insta-tile" href="https://www.instagram.com/phyeasyo.physio/" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=800&q=80" alt="Rehabilitation clinic Instagram preview" />
+          </a>
+          <a class="insta-tile" href="https://www.instagram.com/phyeasyo.physio/" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1584516150909-c43483ee7932?auto=format&fit=crop&w=800&q=80" alt="Physio wellness Instagram preview" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section cream">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Visit us</span>
+          <h2>Let’s get you moving again.</h2>
+          <p class="lead">
+            Walk in, call, or book on WhatsApp. We are here to help.
+          </p>
+
+          <div class="contact-list">
+            <a class="contact-row" href="tel:+919876543210">
+              <div class="icon">☎</div>
+              <div>
+                <span>Call</span>
+                <strong>+91 98765 43210</strong>
+              </div>
+            </a>
+
+            <a
+              class="contact-row"
+              href="https://wa.me/919876543210?text=Hi%20PhyEasyO%2C%20I%20would%20like%20to%20book%20an%20appointment."
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="icon">☘</div>
+              <div>
+                <span>WhatsApp</span>
+                <strong>Chat with the clinic</strong>
+              </div>
+            </a>
+
+            <a class="contact-row" href="mailto:phyeasyo@gmail.com">
+              <div class="icon">✉</div>
+              <div>
+                <span>Email</span>
+                <strong>phyeasyo@gmail.com</strong>
+              </div>
+            </a>
+
+            <div class="contact-row">
+              <div class="icon">⌖</div>
+              <div>
+                <span>Address</span>
+                <strong>57-A, Pocket 1, Mayur Vihar Phase 1, Delhi-110091</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe
+            title="PhyEasyO Clinic Location"
+            src="https://www.google.com/maps?q=57-A%20Pocket%201%20Mayur%20Vihar%20Phase%201%20Delhi%20110091&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> PhyEasyO Physiotherapy. Rehab to Fit.</p>
+      <a href="https://www.instagram.com/phyeasyo.physio/" target="_blank" rel="noopener">
+        @phyeasyo.physio
+      </a>
+    </div>
+  </footer>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/919876543210?text=Hi%20PhyEasyO%2C%20I%20would%20like%20to%20book%20an%20appointment."
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat on WhatsApp"
+  >
+    ☎
+  </a>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
